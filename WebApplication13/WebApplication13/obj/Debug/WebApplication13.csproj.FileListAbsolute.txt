@@ -1,0 +1,2 @@
+C:\Users\karan\source\repos\WebApplication13\WebApplication13\obj\Debug\WebApplication13.csproj.AssemblyReference.cache
+C:\Users\karan\source\repos\WebApplication13\WebApplication13\obj\Debug\WebApplication13.csproj.CoreCompileInputs.cache

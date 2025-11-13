@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="train_master" Class="TrainDataDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.train_info" Member="train_infos">
+    <Type Name="train_info">
+      <Column Name="train_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="train_name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="train_type" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="arrival_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="departure_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="start_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="end_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.sp_DeleteTrain" Method="sp_DeleteTrain">
+    <Parameter Name="train_id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.sp_GetTrains" Method="sp_GetTrains">
+    <ElementType Name="sp_GetTrainsResult">
+      <Column Name="train_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="train_name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="train_type" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="arrival_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="departure_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="start_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="end_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_InsertTrain" Method="sp_InsertTrain">
+    <Parameter Name="train_name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="train_type" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="arrival_time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="departure_time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="start_location" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="end_location" Type="System.String" DbType="NVarChar(100)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.sp_SearchTrain" Method="sp_SearchTrain">
+    <Parameter Name="keyword" Type="System.String" DbType="NVarChar(100)" />
+    <ElementType Name="sp_SearchTrainResult">
+      <Column Name="train_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="train_name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="train_type" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="arrival_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="departure_time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="start_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="end_location" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_UpdateTrain" Method="sp_UpdateTrain">
+    <Parameter Name="train_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="train_name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="train_type" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="arrival_time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="departure_time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="start_location" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="end_location" Type="System.String" DbType="NVarChar(100)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

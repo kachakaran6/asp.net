@@ -1,0 +1,27 @@
+﻿@model WebApplication18.Models.Book
+
+@{
+    ViewBag.Title = "Add New Book";
+}
+
+<h2>Add New Book</h2>
+
+@using (Html.BeginForm())
+{
+    <div>
+        @Html.LabelFor(m => m.book_name)
+        @Html.TextBoxFor(m => m.book_name)
+        @Html.ValidationMessageFor(m => m.book_name)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.author)
+        @Html.TextBoxFor(m => m.author)
+        @Html.ValidationMessageFor(m => m.author)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.price)
+        @Html.TextBoxFor(m => m.price)
+        @Html.ValidationMessageFor(m => m.price)
+    </div>
+    <input type="submit" value="Add Book" />
+}

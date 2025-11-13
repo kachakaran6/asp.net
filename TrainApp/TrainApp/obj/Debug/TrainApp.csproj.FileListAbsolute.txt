@@ -1,0 +1,2 @@
+C:\Users\karan\source\repos\TrainApp\TrainApp\obj\Debug\TrainApp.csproj.AssemblyReference.cache
+C:\Users\karan\source\repos\TrainApp\TrainApp\obj\Debug\TrainApp.csproj.CoreCompileInputs.cache

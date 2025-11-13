@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Students>
+  <Student>
+    <Id>1</Id>
+    <Name>Ram</Name>
+    <Department>CSE</Department>
+  </Student>
+  <Student>
+    <Id>2</Id>
+    <Name>Priya</Name>
+    <Department>ECE</Department>
+  </Student>
+  <Student>
+    <Id>4</Id>
+    <Name>Kumar</Name>
+    <Department>ECE</Department>
+  </Student>
+  <Student>
+    <Id>5</Id>
+    <Name>Karan</Name>
+    <Department>MCA</Department>
+  </Student>
+</Students>

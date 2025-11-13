@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karan\\source\\repos\\WebApplication18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|c:\\users\\karan\\source\\repos\\webapplication18\\webapplication18\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2567A1F-EA29-4859-86BD-A620858B9550}|WebApplication18\\WebApplication18.csproj|solutionrelative:webapplication18\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Models\\BookDBContext.cs",
+              "RelativeDocumentMoniker": "WebApplication18\\Models\\BookDBContext.cs",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Models\\BookDBContext.cs",
+              "RelativeToolTip": "WebApplication18\\Models\\BookDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:59:42.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication18\\Web.config",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Web.config",
+              "RelativeToolTip": "WebApplication18\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-15T13:51:07.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "WebApplication18\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Models\\Book.cs",
+              "RelativeToolTip": "WebApplication18\\Models\\Book.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:45:17.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplication18\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplication18\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T14:42:52.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication18\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication18\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T14:43:36.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "WebApplication18\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\karan\\source\\repos\\WebApplication18\\WebApplication18\\Controllers\\BookController.cs",
+              "RelativeToolTip": "WebApplication18\\Controllers\\BookController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:46:17.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
